@@ -1,0 +1,23 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "label": "tache 1",
+      "done": false,
+      "createdAt": "2026-05-02"
+    },
+    {
+      "id": "2",
+      "label": "tache 2",
+      "done": true,
+      "createdAt": "2026-05-02"
+    },
+    {
+      "id": "6JjrvYMugoU",
+      "label": "dga",
+      "done": false,
+      "createdAt": "2026-05-02T23:51:12.729Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
